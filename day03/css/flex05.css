@@ -1,0 +1,36 @@
+.title{
+    display: flex;
+    font-weight: 700;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+.highlight{
+    color: #00c4c4;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.container{
+    display: flex;
+    width: 450px;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.item{
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+}
+
+.item img{
+    width: 220px;
+    margin-bottom: 5px;
+}
+
+.item span{
+    margin: 3px;
+}
+
+

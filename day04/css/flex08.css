@@ -1,0 +1,46 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    border: solid 3px black;
+    width: 500px;
+    padding: 20px;
+    gap: 10px;
+
+}
+
+.box-wrap{
+    display: flex;
+    gap: 10px;
+
+}
+.green-box{
+    width: 300px;
+    height: 200px;
+    background-color: green;
+}
+
+.yellow-box{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: yellow;
+}
+
+.pink-box{
+    width: 300px;
+    height: 320px;
+    background-color: hotpink;
+}
+
+.purple-box{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.item{
+    width: 200px;
+    height: 100px;
+    background-color: purple;
+}

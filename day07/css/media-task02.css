@@ -1,0 +1,73 @@
+img {
+    width: 200px;
+    opacity: 0;
+}
+
+.spinner {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.twinkle {
+    /* 아래와 같이 이용하는 코드가 어떤 화면이 중간에 위치할 수 있게함 */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.twinkle:hover {
+    transform: scale(3);
+    transition: all 0.5s ease;
+}
+
+@keyframes rotate {
+    from {
+        transform: translate(-50%, -50%) rotate(0);
+    }
+    
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+
+@keyframes up-down {
+    0% {
+        transform: translate(0, 0);
+    }
+
+    50% {
+        transform: translate(0, -10px);
+    }
+
+    100% {
+        transform: translate(0, 0);
+    }
+}
+
+/* 미디어쿼리는 코드에서 제일 아래 위치함 */
+/* 모바일 */
+@media screen and (min-width:345px) and (max-width:767px){
+    .ganadi {
+        opacity: 1;
+        animation: up-down 1s linear infinite;
+    }
+}
+
+/* 테블릿 */
+@media screen and (min-width:768px) and (max-width:1279px){
+    .spinner {
+        opacity: 1;
+        animation: rotate 3s linear infinite;
+    }
+}
+
+/* 데스크탑 */
+@media screen and (min-width:1280px){
+    .twinkle {
+        opacity: 1;
+    }
+}

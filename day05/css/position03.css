@@ -1,0 +1,31 @@
+.content{
+    height: 500px;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+}
+
+.box1{
+    background-color: aliceblue;
+    position: sticky;
+    top: 50px;
+    right: 0;
+}
+
+.box2{
+    background-color: antiquewhite;
+}
+
+.box3{
+    background-color: aquamarine;
+}
+
+.box4{
+    background-color: cadetblue;
+}
+
+.box5{
+    background-color: blueviolet;
+}

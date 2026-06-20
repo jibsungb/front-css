@@ -1,0 +1,22 @@
+.container{
+    width: 800px;
+    height: 800px;
+    border: solid 2px black;
+
+    position: relative;
+}
+
+img{
+    width: 400px;
+}
+
+.loopy{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.apeach{
+    transform: scale(0.5) rotate(360deg) skew(10deg);
+}

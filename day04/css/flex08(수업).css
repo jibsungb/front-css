@@ -1,0 +1,43 @@
+.border {
+    width: 510px;
+    padding: 20px;
+    border: solid 2px black;
+}
+
+.content-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    width: 510px;
+    gap: 10px;
+    
+}
+.content:nth-child(1) {
+    width: 300px;
+    height: 200px;
+    background-color: green;
+}
+
+.content:nth-child(2) {
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+    border-radius: 50%;
+}
+
+.content:nth-child(3) {
+    width: 300px;
+    height: 320px;
+    background-color: pink;
+}
+
+.box-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.box {
+    width: 200px;
+    height: 100px;
+    background-color: blue;
+}

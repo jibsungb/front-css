@@ -1,0 +1,15 @@
+.apple{
+    color: red;
+}
+
+strong{
+    font-size: 20px;
+}
+
+#banana{
+    color: yellow;
+}
+
+.banana{
+    color: blue !important;
+}

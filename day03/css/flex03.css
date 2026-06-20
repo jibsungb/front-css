@@ -1,0 +1,30 @@
+.item-wrap{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 230px;
+    justify-content: center;
+    
+}
+.container{
+    width: 750px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-evenly;
+}
+.item{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.item img{
+    width: 54px;
+}
+
+.item span{
+    color: #666666;
+    font-size: 11px;
+}
+

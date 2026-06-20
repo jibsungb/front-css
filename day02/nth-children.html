@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>형제 요소 선택자</title>
+    <style>
+        /* 6번째 자식에 속성 적용 (방법1: 클래스 이용) */
+        .point{
+            color: red;    
+        }
+        /* 6번째 자식에 속성 적용 (방법2: 형제 요소 선택자 이용) */
+        li:nth-child(6){
+            color: blue;
+        }
+        /* 첫번째 자식에 속성 적용 */
+        li>li:first{
+            color: blueviolet;
+        }
+        /* 마지막 자식에 속성 적용 */
+        ul>li:last-child{
+            color: green;
+        }
+        /* 1,2,3 자식에 속성 적용
+           -n이면 n이 첫번째부터 적용
+        */
+    
+        ul>li:nth-child(-n+3){
+            color: aqua;
+        }
+        /* 6,7,8 자식에 속성 적용
+           n이면 숫자만큼 이동 후 적용
+        */
+        ul>li:nth-child(n+6){
+            color: yellow;
+        }
+        /* 3~7번 자식에 속성 적용
+           겹치는 부분을 적용
+        */
+        ul>li:nth-child(n+3):nth-child(-n+7){
+            color:orange;
+        }
+    </style>
+
+</head>
+<body>
+    <!--ul.list>li{$}*8 
+        $는 값을 의미-->
+    <ul class="list">
+        <li>1번째 자식</li>
+        <li>2번째 자식</li>
+        <li>3번째 자식</li>
+        <li>4번째 자식</li>
+        <li>5번째 자식</li>
+        <li class="point">6번째 자식</li>
+        <li>7번째 자식</li>
+        <li>8번째 자식</li>
+    </ul>
+    
+</body>
+</html>

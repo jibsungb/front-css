@@ -1,0 +1,22 @@
+.border{
+    border: solid 3px black;
+    width: 410px;
+    padding: 10px;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.box-wrap{
+    display: flex;
+    gap: 10px;
+}
+
+.box{
+    width: 200px;
+    height: 100px;
+    background-color: orangered;
+}
+

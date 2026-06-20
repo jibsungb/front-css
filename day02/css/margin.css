@@ -1,0 +1,47 @@
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: pink;
+
+    /*개발자툴(구글창F12)에서 스타일 확인 후 코드를 넣으면 좋음*/
+}
+
+.box:first-child{
+    margin-bottom: 20px;
+    margin-top: 100px;
+    padding-right: 20px;
+}
+
+.box:nth-child(2){
+    background-color: blue;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.box:nth-child(3){
+    background-color: green;
+    /* 
+    4방향이 같을 때 
+    top, bottom 등 표기없이 margin만 넣어주면 됨
+    */
+    margin: 10px;
+}
+
+.box:nth-child(4){
+    /* 
+    4방향이 모두 다를 때
+    시계방향 크기 적어주기 (위→오른쪽→아래→왼쪽) 
+    */
+    background-color: green;
+    margin: 10px 100px 50px 20px;
+}
+
+.box:nth-child(5){
+    /* 상하, 좌우가 각각 같을 때 */
+    margin: 10px 50px;
+}
+
+.box:last-child{
+/* margin 속성이름만 이용해서 아래만 100px margin 추가 */
+    margin: 0 0 100px 0;
+}

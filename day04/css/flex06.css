@@ -1,0 +1,16 @@
+.border{
+    border: solid 3px black;
+    width: 420px;
+    padding: 20px;
+}
+.container{
+    width: 420px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.box{
+    width: 200px;
+    height: 100px;
+    background-color: orange;
+    margin: 5px;
+}

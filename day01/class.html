@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>클래스 선택자(.)</title>
+    <style>
+        .green-text{
+            color: green;
+        }
+        .blue-text{
+            color: blue;
+            height: 30px;
+        }
+        /* 우선순위가 높은 선택자가 적용됨
+            (같은 스타일 속성만 우선순위가 적용됨)
+        */
+        #red-text{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="blue-text">클래스 선택자</h1>
+    <h2>특정 부분에 스타일 적용하기</h2>
+    <p class="green-text">
+        태그 선택자를 지정하면 그 태그가 사용된 모든 요소에 적용됨
+    </p>
+    <p>
+        그런데 같은 태그라도 서로 다른 스타일을 사용하고 싶으면 어떻게 해야할까? <br />
+        <span id="red-text" class="green-text blue-text">특정 그룹에에만 스타일을 적용하고 싶다면 클래스 선택자를 사용해야 함</span>
+        클래스이름은 나중에 기억하기 쉬운 이름으로 저장하고, 여러번 중복하여 이름을 설정할 수 있다.    
+    </p>
+</body>
+</html>

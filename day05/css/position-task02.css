@@ -1,0 +1,38 @@
+.container {
+    width: 800px;
+    position: relative;
+}
+
+.container > .bg {
+    width: 100%;
+}
+
+.circle {
+    width: 50px;
+    position: absolute;
+}
+
+.circle1{
+    right: 2%;
+    top: 83%;
+}
+
+.circle2{
+    right: 41%;
+    top: 29%;
+}
+
+.circle3{
+    right: 2%;
+    top: 62%;
+}
+
+.circle4{
+    right: 23%;
+    top: 68%;
+}
+
+.circle5{
+    right: 26%;
+    top: 16%;
+}

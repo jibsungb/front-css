@@ -1,0 +1,15 @@
+.loopy{
+    animation: my-animation 2s cubic-bezier(0, 0.41, 0.57, 1.43)
+}
+
+/* 애니메이션은 모든 속성의 마지막에 선언 */
+@keyframes my-animation {
+        /* 1번 째 방법 */
+    from{
+        transform: translate(0, 1000px);
+    }
+    
+    to{
+        transform: translate(0, 0);
+    }
+}

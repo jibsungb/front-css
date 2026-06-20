@@ -1,0 +1,15 @@
+/* #container{
+    width: 200px;
+    height: 200px;
+    background-color: rgba(255, 0, 255, 0.3) */
+    /*rgba는 투명도조절 가능 alpha(0~1)*/
+
+    /*16진수 표현법*/
+    /*container의 색깔을 cyan으로 변경*/
+    #container{
+        width: 200px;
+        height: 200px;
+        background-color: #00ffff;
+        opacity: 0.2;
+    }
+

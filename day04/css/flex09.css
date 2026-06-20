@@ -1,0 +1,58 @@
+.left-wrap {
+    width: 740px;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+.main-img > img {
+    width: 100%;
+}
+
+.story-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: solid 2px #00C4C4;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.story-content {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+.story-content > .wai {
+    font-size: 12px;
+    color: #8B95A1;
+    font-weight: 300;
+}
+
+.story-content > .beta {
+    font-size: 10px;
+    color: #4E5968;
+    border: solid 0.5px #4E5968;
+    border-radius: 10px;
+    padding: 0 4px 2px 4px;
+}
+
+.story-content:nth-child(1) {
+    gap: 6px;
+}
+
+.story-icon-wrap {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.story-icon-wrap > .story-text{
+    display: flex;
+    flex-direction: column;
+}
+
+.story-icon-wrap > .story-text > span:nth-child(2) {
+    font-weight: 300;
+}
